@@ -17,6 +17,7 @@ function App() {
   setContacts((prevContacts) =>
     prevContacts.filter((contact) => contact.id !== id)
   );
+  
 };
 const updateContact =(updatedContact) => {
   setContacts((prevContacts) =>
