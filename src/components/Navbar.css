@@ -1,0 +1,37 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: #ffffff;
+  box-shadow: 0 3px 15px rgba(70, 55, 130, 0.07);
+}
+
+.logo h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #292447;
+}
+
+.logo span {
+  color: #6c63ff;
+}
+
+.navbar ul {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  list-style: none;
+}
+
+.navbar a {
+  color: #77748c;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: #6c63ff;
+}
